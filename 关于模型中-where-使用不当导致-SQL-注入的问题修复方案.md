@@ -9,6 +9,6 @@ this.model('user').where({id: this.get('id')}).find();
 为此，框架加了个转义的策略，当发现参数值为数组，且第一个参数为 where 中的关键字时，那么在后面补个空格，如：`['!=', 3]` 变成 `['!= ', 3]`，这样后续 where 里解析时会报参数不合法的错误，从而避免安全问题。
 
 升级方案如下：
-* ThinkJS@3 项目中升级 thinkjs@3.1.2，think-model@1.10，think-model-abstract@1.1.
-* ThinkJS@2 项目中升级 thinkjs@2.2.22
-* ThinkJS@1 项目中升级 thinkjs@1.2.12
+* ThinkJS@3 项目中升级 `thinkjs@3.1.2`，`think-model@1.1.0`，`think-model-abstract@1.1.0`
+* ThinkJS@2 项目中升级 `thinkjs@2.2.22`
+* ThinkJS@1 项目中升级 `thinkjs@1.2.12`
