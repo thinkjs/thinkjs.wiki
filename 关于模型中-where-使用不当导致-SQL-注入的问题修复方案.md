@@ -11,7 +11,7 @@ this.model('user').where({id: this.get('id')}).find();
 升级方案如下：
 * ThinkJS@3 项目中升级 `thinkjs@3.1.2`，`think-model@1.1.1`，`think-model-abstract@1.1.0`
 * ThinkJS@2 项目中升级 `thinkjs@2.2.24`
-* ThinkJS@1 项目中升级 `thinkjs@1.2.14`
+* ThinkJS@1 项目中升级 `thinkjs@1.2.15`
 
 一定要在 Logic 中对参数作安全校验！
 
